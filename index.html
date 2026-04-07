@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Óleo Recicla SV - Transforme Resíduos em Impacto Ambiental</title>
+    <meta name="description" content="Doe óleo de cozinha em São Vicente e ajude a preservar nossos rios e mares. Encontre os pontos de coleta mais próximos de você.">
+    <meta name="keywords" content="reciclagem óleo, São Vicente, biodiesel, meio ambiente, coleta óleo cozinha">
+    <meta name="author" content="Óleo Recicla SV">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://oleoreciclasv.com/">
+    <meta property="og:title" content="Óleo Recicla SV - Transforme Resíduos em Impacto Ambiental">
+    <meta property="og:description" content="Doe óleo de cozinha em São Vicente e ajude a preservar nossos rios e mares.">
+    <meta property="og:image" content="https://oleoreciclasv.com/assets/images/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://oleoreciclasv.com/">
+    <meta property="twitter:title" content="Óleo Recicla SV - Transforme Resíduos em Impacto Ambiental">
+    <meta property="twitter:description" content="Doe óleo de cozinha em São Vicente e ajude a preservar nossos rios e mares.">
+    <meta property="twitter:image" content="https://oleoreciclasv.com/assets/images/og-image.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Navbar Fixa -->
+    <header class="navbar">
+        <nav class="container navbar-content">
+            <div class="logo">
+                <span class="icon">♻️</span> <strong>Óleo Recicla SV</strong>
+            </div>
+            
+         
+          
+            
+            <div class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#hero">Início</a></li>
+                    <li><a href="#impacto">Impacto</a></li>
+                    <li><a href="#graficos">Dados</a></li>
+                    <li><a href="#como">Como Fazer</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#pontos">Encontrar</a></li>
+                    <li><a href="#equipe">Equipe</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section com CTA Forte -->
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Cada Litro Conta</h1>
+                <p class="hero-subtitle">1 litro de óleo pode poluir <strong>25 mil litros de água</strong>. Você pode fazer a diferença.</p>
+                <p class="hero-description">Doe seu óleo de cozinha usado e transforme resíduos em biodiesel, sabão e energia limpa. É simples, rápido e salva o planeta.</p>
+                <div class="hero-ctas">
+                    <a href="#pontos" class="btn btn-primary btn-large">Encontrar Ponto de Coleta Agora</a>
+                    <a href="#impacto" class="btn btn-secondary btn-large">Saiba o Impacto Real</a>
+                </div>
+                <p class="hero-trust">Projeto de Extensão da Faculdade Unimes</p>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+
+                    <div class="card-number">25K</div>
+                    <p>Litros de água<br>poluídos por 1L</p>
+                </div>
+                <div class="floating-card card-2">
+                    <div class="card-number">270T</div>
+                    <p>Recicladas em<br>2024 em SV</p>
+                </div>
+                <div class="floating-card card-3">
+                    <div class="card-number">4</div>
+                    <p>Ecopontos<br>na cidade</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Por Que Doar -->
+    <section class="section why-section">
+        <div class="container">
+            <h2 class="section-title">Por que doar óleo usado?</h2>
+            <p class="section-subtitle">Sua ação gera benefícios reais para o meio ambiente e a comunidade.</p>
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-icon">🌿</div>
+                    <h3>Protege rios e praias</h3>
+                    <p>Evita que óleo polua o sistema de drenagem e chegue ao mar, preservando a vida marinha.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">⚡</div>
+                    <h3>Gera energia limpa</h3>
+                    <p>O óleo recolhido é transformado em biodiesel, reduzindo emissão de CO₂ e poluentes.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">🤝</div>
+                    <h3>Ajuda a economia local</h3>
+                    <p>O material é processado por cooperativas, gerando renda e emprego em São Vicente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Impacto com Números -->
+    <section id="impacto" class="section impact-section">
+        <div class="container">
+            <h2 class="section-title">O Impacto Real da Sua Doação</h2>
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <div class="impact-icon">🌊</div>
+                    <h3>Protege Ecossistemas</h3>
+                    <p>Evita a poluição de rios, lagos e oceanos. A fauna marinha de São Vicente agradece.</p>
+                    <div class="impact-stat">100% de proteção</div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-icon">💰</div>
+                    <h3>Economia Circular</h3>
+                    <p>Seu óleo vira biodiesel, sabão ecológico e tintas sustentáveis. Renda para cooperativas.</p>
+                    <div class="impact-stat">+R$ 50M/ano</div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-icon">🏠</div>
+                    <h3>Evita Entupimentos</h3>
+                    <p>Óleo solidificado nos canos causa danos caros. Sua ação economiza recursos públicos.</p>
+                    <div class="impact-stat">-80% problemas</div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-icon">⚡</div>
+                    <h3>Energia Limpa</h3>
+                    <p>O biodiesel gerado reduz emissões de carbono. Contribui para um futuro sustentável.</p>
+                    <div class="impact-stat">-40% CO₂</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Estatísticas Animadas -->
+    <section class="section stats-section">
+        <div class="container">
+            <h2 class="section-title">Números que Inspiram</h2>
+            <p class="section-subtitle">O impacto real da reciclagem de óleo em São Vicente</p>
+            
+            <div class="animated-stats">
+                <div class="stat-circle">
+                    <div class="stat-number" data-target="270">0</div>
+                    <div class="stat-label">Toneladas<br>Recicladas</div>
+                </div>
+                
+                <div class="stat-circle">
+                    <div class="stat-number" data-target="15000">0</div>
+                    <div class="stat-label">Doadores<br>Ativos</div>
+                </div>
+                
+                <div class="stat-circle">
+                    <div class="stat-number" data-target="50000000">0</div>
+                    <div class="stat-label">Litros de Água<br>Protegidos</div>
+                </div>
+                
+                <div class="stat-circle">
+                    <div class="stat-number" data-target="4">0</div>
+                    <div class="stat-label">Ecopontos<br>Ativos</div>
+                </div>
+                
+                <div class="stat-circle">
+                    <div class="stat-number" data-target="85">0</div>
+                    <div class="stat-label">Redução de<br>Poluição (%)</div>
+                </div>
+                
+                <div class="stat-circle">
+                    <div class="stat-number" data-target="50000">0</div>
+                    <div class="stat-label">Reais em<br>Renda Gerada</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Gráficos em Tempo Real -->
+    <section id="graficos" class="section charts-section">
+        <div class="container">
+            <h2 class="section-title">Dados em Tempo Real - Óleo Recicla SV</h2>
+            <p class="section-subtitle">Acompanhe o impacto das doações em São Vicente</p>
+            
+            <!-- Contador Principal de Óleo de Cozinha -->
+            <div class="oil-counter">
+                <div class="counter-card">
+                    <h3>🫒 Óleo de Cozinha Coletado Hoje</h3>
+                    <div class="counter-display">
+                        <span id="oilToday">0</span>
+                        <span class="unit">litros</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <p class="counter-meta">Meta diária: 50 litros | <span id="percentage">0%</span></p>
+                </div>
+                
+                <div class="support-info">
+                    <p>🏛️ <strong>Apoio:</strong> Faculdade Unimes</p>
+                    <p>📞 Contato: (13) 3464-1332</p>
+                    <p>📧 cooperativasv@gmail.com</p>
+                </div>
+            </div>
+            
+            <div class="charts-grid">
+                <div class="chart-card">
+                    <h3>Doações por Tipo de Óleo</h3>
+                    <canvas id="oilTypesChart"></canvas>
+                </div>
+                
+                <div class="chart-card">
+                    <h3>Meta Semanal</h3>
+                    <canvas id="weeklyGoalChart"></canvas>
+                </div>
+            </div>
+            
+            <div class="live-stats">
+                <div class="live-stat">
+                    <div class="stat-number" id="totalDonors">15,247</div>
+                    <p>Total de Doadores</p>
+                    <span class="live-indicator">🔴 AO VIVO</span>
+                </div>
+                <div class="live-stat">
+                    <div class="stat-number" id="totalOil">270.5T</div>
+                    <p>Óleo Reciclado (toneladas)</p>
+                    <span class="live-indicator">🔴 AO VIVO</span>
+                </div>
+                <div class="live-stat">
+                    <div class="stat-number" id="waterSaved">50.2M</div>
+                    <p>Litros de Água Protegidos</p>
+                    <span class="live-indicator">🔴 AO VIVO</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Prova Social -->
+    <section class="section social-proof-section">
+        <div class="container">
+            <h2 class="section-title">Junte-se a Milhares de Pessoas</h2>
+            <div class="stats-row">
+                <div class="stat-box">
+                    <div class="stat-number">15K+</div>
+                    <p>Pessoas já doaram</p>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">270T</div>
+                    <p>Óleo reciclado em 2024</p>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">4</div>
+                    <p>Ecopontos ativos</p>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">50M</div>
+                    <p>Litros de água protegidos</p>
+                </div>
+            </div>
+            
+            <!-- Certificações e Parceiros -->
+            <div class="certifications">
+                <h3>Certificações e Parceiros</h3>
+                    <div class="cert-item">
+                        <div class="cert-icon">🎓</div>
+                        <span>Faculdade Unimes</span>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-icon">♻️</div>
+                        <span>Cooperativa Óleo Vale</span>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-icon">🔬</div>
+                        <span>Biolitoral</span>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-icon">🌱</div>
+                        <span>Instituto Ambiental</span>
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Blog/Notícias -->
+    <section class="section blog-section">
+        <div class="container">
+            <h2 class="section-title">Notícias e Dicas Ambientais</h2>
+            <p class="section-subtitle">Fique por dentro das novidades sobre reciclagem e sustentabilidade</p>
+            
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-icon">🌍</div>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Meta 2026: Zero Óleo nos Rios</h3>
+                        <p>Campanha municipal visa eliminar completamente o descarte inadequado de óleo de cozinha até 2026.</p>
+                        <span class="blog-date">15 Dez 2025</span>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-icon">🔬</div>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Novo Processo de Reciclagem</h3>
+                        <p>Tecnologia inovadora permite transformar óleo usado em biocombustível de alta qualidade.</p>
+                        <span class="blog-date">8 Dez 2025</span>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-icon">📚</div>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Educação Ambiental nas Escolas</h3>
+                        <p>Programa piloto leva conscientização sobre reciclagem para 15 escolas municipais.</p>
+                        <span class="blog-date">1 Dez 2025</span>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="blog-cta">
+                <a href="#" class="btn btn-secondary">Ver Todas as Notícias</a>
+            </div>
+        </div>
+    </section>
+
+   
+          
+
+    <!-- Seção Como Fazer (Passo a Passo) -->
+    <section id="como" class="section how-section">
+        <div class="container">
+            <h2 class="section-title">Como Fazer em 4 Passos Simples</h2>
+            <div class="steps-container">
+                <div class="step-card">
+                    <div class="step-icon">1</div>
+                    <h3>Reúna o Óleo</h3>
+                    <p>Deixe esfriar após o uso. Filtre com pano ou peneira para remover resíduos.</p>
+                </div>
+                <div class="step-divider">→</div>
+                <div class="step-card">
+                    <div class="step-icon">2</div>
+                    <h3>Armazene</h3>
+                    <p>Coloque em garrafas PET transparentes. Feche bem a tampa e guarde em local seguro.</p>
+                </div>
+                <div class="step-divider">→</div>
+                <div class="step-card">
+                    <div class="step-icon">3</div>
+                    <h3>Localize</h3>
+                    <p>Use nosso mapa para encontrar o Ecoponto mais próximo. Aberto seg-sáb.</p>
+                </div>
+                <div class="step-divider">→</div>
+                <div class="step-card">
+                    <div class="step-icon">4</div>
+                    <h3>Doe!</h3>
+                    <p>Entregue seu óleo. Pronto! Você ajudou a salvar o planeta.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Conquistas -->
+    <section class="section achievements-section">
+        <div class="container">
+            <h2 class="section-title">Nossas Conquistas</h2>
+            <p class="section-subtitle">Reconhecimento pelo trabalho em sustentabilidade</p>
+            
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">🏆</div>
+                    <h3>Prêmio Inovação Ambiental 2024</h3>
+                    <p>Faculdade Unimes - Categoria Projetos de Extensão</p>
+                    <span class="achievement-date">Dezembro 2024</span>
+                </div>
+                
+                <div class="achievement-card">
+                    <div class="achievement-icon">🌟</div>
+                    <h3>Certificação ISO 14001</h3>
+                    <p>Sistema de Gestão Ambiental para processos de reciclagem</p>
+                    <span class="achievement-date">Novembro 2024</span>
+                </div>
+                
+                <div class="achievement-card">
+                    <div class="achievement-icon">🤝</div>
+                    <h3>Parceria com Biolitoral</h3>
+                    <p>Colaboração técnica para processamento industrial de óleo</p>
+                    <span class="achievement-date">Setembro 2024</span>
+                </div>
+                
+                <div class="achievement-card">
+                    <div class="achievement-icon">📊</div>
+                    <h3>270 Toneladas Recicladas</h3>
+                    <p>Meta anual superada com 15% acima do previsto</p>
+                    <span class="achievement-date">Dezembro 2024</span>
+                </div>
+                
+                <div class="achievement-card">
+                    <div class="achievement-icon">🎓</div>
+                    <h3>15 Monografias Acadêmicas</h3>
+                    <p>Pesquisas desenvolvidas por estudantes da Unimes</p>
+                    <span class="achievement-date">2024</span>
+                </div>
+                
+                <div class="achievement-card">
+                    <div class="achievement-icon">🌍</div>
+                    <h3>Programa Municipal</h3>
+                    <p>Modelo replicado em outras cidades do litoral paulista</p>
+                    <span class="achievement-date">2025</span>
+                </div>
+            </div>
+        </div>
+  <dvi>
+    <div>
+        
+    </div>
+  </dvi>
+
+    <!-- Seção Sobre Nós -->
+    <section id="sobre" class="section about-section">
+        <div class="container">
+            <h2 class="section-title">Sobre o Óleo Recicla SV</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>O <strong>Óleo Recicla SV</strong> é uma iniciativa acadêmica da Faculdade Unimes em parceria com cooperativas locais e empresas especializadas, lançada em 2023 para combater a poluição causada pelo descarte inadequado de óleo de cozinha.</p>
+                    <p>Nosso objetivo é conscientizar a população sobre a importância da reciclagem de óleo usado, transformando um resíduo doméstico em recursos valiosos para a comunidade através de pesquisa aplicada e extensão universitária.</p>
+                    <p>Com o apoio de estudantes, professores e voluntários, já reciclamos mais de 270 toneladas de óleo em 2024, protegendo milhões de litros de água e gerando renda para famílias carentes através de cooperativas certificadas.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="about-stat">
+                        <div class="stat-number">2023</div>
+                        <p>Ano de lançamento</p>
+                    </div>
+                    <div class="about-stat">
+                        <div class="stat-number">5</div>
+                        <p>Parceiros envolvidos</p>
+                    </div>
+                    <div class="about-stat">
+                        <div class="stat-number">100%</div>
+                        <p>Transparente e certificado</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de FAQ -->
+    <section id="faq" class="section faq-section">
+        <div class="container">
+            <h2 class="section-title">Perguntas Frequentes</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>Posso doar óleo de qualquer tipo?</h3>
+                    <p>Aceitamos exclusivamente óleo de cozinha usado, proveniente de preparações domésticas, como óleo de soja, girassol, canola e similares. Não aceitamos óleo de fritura industrial ou óleo misturado com água ou outros resíduos.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>É seguro doar óleo?</h3>
+                    <p>Sim, desde que o óleo seja armazenado adequadamente em recipientes fechados e limpos. Evite despejar o óleo no ralo para prevenir obstruções nas tubulações e contaminação ambiental.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Quanto óleo posso doar de uma vez?</h3>
+                    <p>Aceitamos doações de qualquer volume! Mesmo quantidades pequenas contribuem significativamente para o meio ambiente. Traga a quantidade que estiver disponível.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Os Ecopontos possuem horários especiais?</h3>
+                    <p>Os Ecopontos geralmente funcionam de segunda a sexta-feira, das 8h às 17h, e aos sábados, das 8h ao meio-dia. Consulte o mapa interativo para verificar os horários específicos de cada ponto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção do Mapa Interativo -->
+    <section id="pontos" class="section map-section">
+        <div class="container">
+            <h2 class="section-title">Encontre o Ponto de Coleta Mais Próximo</h2>
+            <p class="section-subtitle">Clique nos marcadores para ver detalhes completos</p>
+            
+            <div id="map" class="map-container"></div>
+            <div id="map-fallback" class="map-fallback">
+                Não foi possível carregar o mapa. Verifique sua conexão ou tente atualizar a página.
+                <br>
+                <a href="https://www.google.com/maps/search/?api=1&query=-23.9642,-46.3854" target="_blank" class="btn btn-secondary map-link">Abrir no Google Maps</a>
+            </div>
+
+            <div class="locations-table">
+                <h3>Todos os Ecopontos de São Vicente</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>📍 Local</th>
+                            <th>🏢 Endereço</th>
+                            <th>⏰ Horário</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Ecoponto Jd. Rio Branco</strong></td>
+                            <td>Av. Ulisses Guimarães, 211</td>
+                            <td>Seg-Sex 8h-17h | Sáb 8h-12h</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ecoponto Vila Voturuá</strong></td>
+                            <td>Av. Juiz de Fora, 48</td>
+                            <td>Seg-Sex 8h-17h | Sáb 8h-12h</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ecoponto Cidade Náutica</strong></td>
+                            <td>Av. Paulo Hourneaux de Moura, 101</td>
+                            <td>Seg-Sex 8h-17h | Sáb 8h-12h</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Cooperativa Óleo Vale</strong></td>
+                            <td>Rua Tambaú, 524 – Vila Fátima</td>
+                            <td>Coleta no local: (13) 3464-1332</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Contato -->
+    <section id="contato" class="section contact-section">
+        <div class="container contact-grid">
+            <div class="contact-info">
+                <h2 class="section-title">Fale com a gente</h2>
+                <p class="section-subtitle">Precisa de ajuda para descartar seu óleo ou quer uma parceria? Entre em contato.</p>
+                <div class="contact-cards">
+                    <div class="contact-card">
+                        <h3>📞 Telefone</h3>
+                        <p>(13) 3464-1332</p>
+                    </div>
+                    <div class="contact-card">
+                        <h3>📧 E-mail</h3>
+                        <p><a href="mailto:cooperativasv@gmail.com">cooperativasv@gmail.com</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <h3>📍 Local</h3>
+                        <p>São Vicente, SP</p>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form" action="mailto:cooperativasv@gmail.com" method="post" enctype="text/plain">
+                <label for="name">Nome</label>
+                <input type="text" id="name" name="Nome" placeholder="Seu nome" required>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="Email" placeholder="seu@email.com" required>
+                <label for="message">Mensagem</label>
+                <textarea id="message" name="Mensagem" rows="5" placeholder="Escreva sua dúvida" required></textarea>
+                <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="section newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Fique por Dentro</h2>
+                    <p>Receba dicas de sustentabilidade, novidades sobre reciclagem e atualizações sobre o impacto ambiental em São Vicente.</p>
+                    <ul class="newsletter-benefits">
+                        <li>📧 Dicas semanais de reciclagem</li>
+                        <li>📰 Notícias sobre sustentabilidade</li>
+                        <li>📊 Relatórios mensais de impacto</li>
+                        <li>🎯 Campanhas exclusivas</li>
+                    </ul>
+                </div>
+                <div class="newsletter-form">
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Seu melhor e-mail" required>
+                        <button type="submit" class="btn btn-primary">Inscrever-se</button>
+                    </form>
+                    <p class="privacy-note">Respeitamos sua privacidade. Cancele a qualquer momento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Óleo Recicla SV</h4>
+                    <p>Projeto de Extensão da Faculdade Unimes<br>Transformando resíduos em impacto ambiental positivo através de pesquisa aplicada e extensão universitária.</p>
+                    <div class="footer-badges">
+                        <span class="badge">🏆 Inovação 2024</span>
+                        <span class="badge">🌱 ISO 14001</span>
+                        <span class="badge">🎓 Extensão Unimes</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato Institucional</h4>
+                    <p>📞 (13) 3464-1332<br>📧 extension@unimes.edu.br<br>📍 Av. Francisco Matarazzo, 612<br>São Vicente - SP</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Parceiros Estratégicos</h4>
+                    <p>Faculdade Unimes<br>Cooperativa Óleo Vale<br>Biolitoral<br>Instituto Ambiental</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes Sociais</h4>
+                    <p>
+                        <a href="#" class="social-link">📘 Facebook</a><br>
+                        <a href="#" class="social-link">📷 Instagram</a><br>
+                        <a href="#" class="social-link">🐦 Twitter</a><br>
+                        <a href="#" class="social-link">💼 LinkedIn</a>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>&copy; 2026 Óleo Recicla SV - Faculdade Unimes. Todos os direitos reservados.</p>
+                    <div class="legal-links">
+                        <a href="#">Política de Privacidade</a> | 
+                        <a href="#">Termos de Uso</a> | 
+                        <a href="#">LGPD</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" title="Voltar ao topo">↑</button>
+
+    <!-- Chatbot Widget -->
+    <div id="chatbot-widget">
+        <div id="chatbot-toggle">
+            <span>💬</span>
+        </div>
+        <div id="chatbot-container" class="hidden">
+            <div id="chatbot-header">
+                <h4>Óleo Recicla SV</h4>
+                <span id="chatbot-close">&times;</span>
+            </div>
+            <div id="chatbot-messages"></div>
+            <div id="chatbot-input">
+                <div id="chatbot-buttons">
+                    <button class="chat-btn" data-question="O que acontece com o óleo doado?">O que acontece com o óleo?</button>
+                    <button class="chat-btn" data-question="Posso doar óleo de qualquer tipo?">Tipos de óleo aceitos</button>
+                    <button class="chat-btn" data-question="Como doar óleo?">Como doar</button>
+                    <button class="chat-btn" data-question="Onde ficam os pontos de coleta?">Pontos de coleta</button>
+                    <button class="chat-btn" data-question="É seguro doar óleo?">Segurança</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
